@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <h1>Contact Info</h1>
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="82cbf552-0154-4c7f-961e-13fc473eaf25">
+            <input type="hidden" name="redirect" value="https://etoulou.github.io/desn368-portfolio/workshops/form/thanks.html">
+            <input type="checkbox" name="botcheck" style="display: none;">
+            <p>
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="email">Your email</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="message">What is your order?</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </p>
+            <p>
+                <button type="submit">Send</button>
+            </p>
+        </form>
+    </main>
+</body>
+</html>

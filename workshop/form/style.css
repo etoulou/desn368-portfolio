@@ -1,0 +1,45 @@
+
+:root {
+  --white: #ffffff;
+  --purple: #625095;
+  --green: #50947C;
+  --yellow: #948E50;
+  --orange: #945D50;
+  --black: #39373F;
+} 
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  background: var(--black);
+  color: var(--white);
+  font-family: Quicksand, serif;
+  font-size: 18px;
+}
+form {
+  max-width: 32rem;
+}
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+input, textarea, button {
+  font: inherit;
+}
+input, textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid var(--white);
+  background: var(--white);
+  color: var(--white);
+}
+input:focus, textarea:focus, button:focus {
+  outline: 3px solid var(--purple);
+  outline-offset: 2px;
+}
+button {
+  font: inherit;
+}
