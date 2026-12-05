@@ -15,9 +15,13 @@ body {
   margin: 0;
   padding: 2rem 1rem;
   background: var(--black);
-  color: var(--white);
+  color: var(--black);
   font-family: Quicksand, serif;
   font-size: 18px;
+}
+h1 {
+  font-family: Fontdiner Swanky, serif;
+  
 }
 form {
   max-width: 32rem;
