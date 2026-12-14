@@ -51,6 +51,17 @@ transition: background-color 400ms ease-out;
   border-radius: 40px;
   color: var(--greyish);
 }
+.card {
+  max-width: 20rem;
+  margin-top: 3rem;
+  padding: 1.5rem;
+  border: 2px solid var(--text);
+  transition: transform 200ms linear;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
 @keyframes rise {
   from {
     opacity: 0;
